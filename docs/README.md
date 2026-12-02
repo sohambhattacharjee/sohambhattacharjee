@@ -1,23 +1,23 @@
-# Dad Engineer — GitHub Pages mockup
+# Dad Engineer
 
-A self-contained first website for Soham Bhattacharjee, adapted from the Dad Engineer profile README. Open `index.html` directly in a browser to review it. It has no build step, external fonts, image dependencies, analytics, or backend.
+Soham Bhattacharjee’s personal GitHub Pages site.
 
-## Content
+Open `index.html` directly in a browser for local review. The site is self-contained: no build step, external fonts, image dependencies, analytics, or backend.
 
-- A personal introduction and current technical interests.
-- Agent Engine, with its experimental status and a clearly labeled static scenario summary.
-- Curiosity Garden, explicitly described as an idea in progress.
-- Existing engineering experiments and published LinkedIn articles.
-- A light/dark theme control and project filters. The content remains available with JavaScript disabled.
+## Updating the site
 
-## Publish later
+Edit `docs/index.html` on the default branch. GitHub Pages should publish from **main → /docs**, configured under **Settings → Pages → Deploy from a branch**. The project-site URL is `https://sohambhattacharjee.github.io/sohambhattacharjee/` once GitHub completes deployment.
 
-This change only adds the mockup source. It does not enable GitHub Pages or change the profile README.
+The profile README at the repository root is independent of the website.
 
-After reviewing and merging, choose the repository's default branch and `/docs` as the source in **Settings → Pages → Deploy from a branch**. The resulting project-site address will be shown by GitHub after deployment; it is not live merely because these files exist.
+## Content and behavior
 
-For a root user site at `sohambhattacharjee.github.io`, instead put `index.html` at the root of a repository named `sohambhattacharjee.github.io` and enable Pages for that repository. A custom domain is optional.
+- Real project links and existing LinkedIn articles.
+- Agent Engine is explicitly experimental; its inventory panel is a static scenario summary.
+- Curiosity Garden links to the runnable SwiftUI family project.
+- Theme and project-filter controls, with static content available without JavaScript.
+- Storage failures do not prevent reading or theme switching.
 
-## Review checks
+## Review
 
-Source checks cover JavaScript syntax, page anchors, document structure, keyboard-focus styling, reduced-motion preferences, static fallbacks, and the theme/filter logic. Browser rendering must still be reviewed in an environment that permits a local preview or after deployment.
+Checked HTML structure, page anchors, JavaScript syntax, theme/filter logic, storage fallback, keyboard focus, touch-target sizes, small-screen navigation, and public GitHub destinations. Browser rendering is verified against the live deployment after publication.
