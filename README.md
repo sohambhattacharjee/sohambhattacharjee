@@ -26,11 +26,23 @@ The repository includes a synthetic inventory demo: a warehouse applies a change
 
 [Read the walkthrough](https://github.com/work-steward/agent-engine#try-it) · [Explore the design](https://github.com/work-steward/agent-engine/blob/main/docs/architecture.md)
 
-### Curiosity Garden
+### [Wingbeat](https://github.com/sohambhattacharjee/wingbeat)
 
-A learning game I'd like to build for my kids, with adaptive questions and a satisfying place to stop. The plan is an open-source iPhone and iPad app for family builds, with progress kept on the device.
+A Rust and WebAssembly sandbox for rewinding a digital ecosystem, changing one condition, and comparing the resulting histories. The same simulation runs in the browser and from the command line.
 
-Still taking shape. One small prototype at a time.
+The latest experiment replays the 2012 Great Plains drought and asks what might change if rain arrived earlier. It combines historical weather with a simplified soil-water and vegetation model.
+
+### [Curiosity Garden](https://github.com/sohambhattacharjee/curiosity-garden)
+
+An offline trivia app for iPhone and iPad, built for my kids and covering kindergarten through grade 5. Questions, progress, parent settings, and reports stay on the device.
+
+Open source, with family builds through Xcode and no monetization.
+
+### [Call Santa](https://github.com/sohambhattacharjee/call-santa)
+
+A little red telephone, an elf named Pip, and a North Pole concert. An offline iPhone and iPad app where children's choices shape the next song, with spoken or tapped answers.
+
+Another family project, built with SwiftUI.
 
 ## From the notebook
 
@@ -52,12 +64,16 @@ Some smaller experiments around the same questions:
 
 - [Temporal order recovery test](https://github.com/temporalio/reference-app-orders-go/pull/137) — checking recovery after a worker restart without creating a duplicate order.
 - [Hyperswitch payment status fix](https://github.com/juspay/hyperswitch-saleor-payment-app/pull/98) — a lookup that failed before reaching the payment provider.
-- [UCP checkout recovery proposal](https://github.com/Universal-Commerce-Protocol/conformance/issues/131) — testing what happens when the checkout completion response is lost.
+- [UCP checkout recovery test](https://github.com/Universal-Commerce-Protocol/conformance/pull/159) — merged coverage for recovering the original order after the completion response is lost.
+- [UCP payment credential test](https://github.com/Universal-Commerce-Protocol/conformance/pull/173) — proposed coverage to catch credentials echoed in checkout responses; under review.
+- [Quizzer](https://github.com/sashanka/quizzer) — contributing to an existing tool that turns source material into Google Forms quizzes. Open proposals cover [contributor guidance](https://github.com/sashanka/quizzer/pull/2), [CI](https://github.com/sashanka/quizzer/pull/3), and [quiz validation](https://github.com/sashanka/quizzer/pull/4).
 
 </details>
 
-## Earlier writing
+## Writing
 
+- [Fanatics — Journey to Cloud](https://medium.com/fanatics-tech-blog/fanatics-journey-to-cloud-2d0083a6adc9) · 2022  
+  Our migration from an on-premises e-commerce platform to AWS, published in the Fanatics Tech Blog.
 - [Web Payments — Deep Dive](https://www.linkedin.com/pulse/web-payments-deep-dive-soham-bhattacharjee) · 2019  
   Lessons from integrating Google Pay through the Payment Request API.
 - [Payment Request API](https://www.linkedin.com/pulse/payment-request-api-soham-bhattacharjee) · 2018  
